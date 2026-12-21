@@ -12,7 +12,9 @@
 
 <table border="0" dellpadding="0" cellspacing="0"> 
   <tr>
-    <td><img src="</td>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_49.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120400z.png" width="300"></td>
   </tr>
 </table>
     <center>Evolution of the Precipitation Neural Network

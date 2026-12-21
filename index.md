@@ -32,13 +32,18 @@
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120618z.png" width="300"></td>
   <tr>
-    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_154.png" width="300"></td>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_152.png" width="300"></td>
     <td></td>
-    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120506z.png" width="300"></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120706z.png" width="300"></td>
   <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_169.png" width="300"></td>
     <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120712z.png" width="300"></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120512z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_186.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120718z.png" width="300"></td>
   <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_202.png" width="300"></td>
     <td></td>

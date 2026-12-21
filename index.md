@@ -79,9 +79,18 @@
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121506z.png" width="300"></td>
   <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_173.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121618z.png" width="300"></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121612z.png" width="300"></td>
+  <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_186.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120718z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_188.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121700z.png" width="300"></td>
   <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_202.png" width="300"></td>
     <td></td>

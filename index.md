@@ -12,9 +12,25 @@
 
 <table border="0" dellpadding="0" cellspacing="0"> 
   <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_8.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120606z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_17.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120612z.png" width="300"></td>
+  <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_49.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120400z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_50.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120700z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_51.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120618z.png" width="300"></td>
   <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_154.png" width="300"></td>
     <td></td>

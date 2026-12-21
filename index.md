@@ -4,11 +4,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
   </head>
   <body>
+    <center>Evolution of the Eastern United States RTMA Self-Organized Map</center>
+  <h4>The Self-Organized Map for the eastern United States is gradually being trained using data collected between March 2025 and the present. As observed data is being collected,
+  starting in December 2026, observed patterns are being assigned to the current SOM nodes. This is a plot of the observed fields compared to the assigned SOM node, arranged according to 
+  the SOM nodes. As the SOM undergoes further training, the similarity between observed pattern and assigned node may decrease. The main objective of this table is to demonstrate how 
+  effective SOM analysis might be.</h4>
+
+<table border="0" dellpadding="0" cellspacing="0"> 
+  <tr>
+    <td><img src="</td>
+  </tr>
+</table>
     <center>Evolution of the Precipitation Neural Network
   <hr>
-
-
-
 <table border="1" cellpadding="1" cellspacing="1">
     <tr>
       <th>Pattern 1000</th>

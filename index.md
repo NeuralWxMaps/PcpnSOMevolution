@@ -32,6 +32,10 @@
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120618z.png" width="300"></td>
   <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_151.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121006z.png" width="300"></td>
+  <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_152.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120706z.png" width="300"></td>

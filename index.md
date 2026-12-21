@@ -32,6 +32,10 @@
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120618z.png" width="300"></td>
   <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_74.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121512z.png" width="300"></td>
+  <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_82.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121300z.png" width="300"></td>
@@ -41,10 +45,22 @@
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121312z.png" width="300"></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121306z.png" width="300"></td>
   <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_105.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121418z.png" width="300"></td>
+  <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_115.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121400z.png" width="300"></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121318z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_118.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121412z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_137.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121500z.png" width="300"></td>
   <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_151.png" width="300"></td>
     <td></td>
@@ -58,6 +74,10 @@
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120712z.png" width="300"></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120512z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_170.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121506z.png" width="300"></td>
   <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_186.png" width="300"></td>
     <td></td>

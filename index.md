@@ -32,6 +32,20 @@
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120618z.png" width="300"></td>
   <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_82.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121300z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_98.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121312z.png" width="300"></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121306z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_115.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121400z.png" width="300"></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd121318z.png" width="300"></td>
+  <tr>
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_151.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd121006z.png" width="300"></td>

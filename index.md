@@ -23,6 +23,14 @@
     <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_169.png" width="300"></td>
     <td></td>
     <td><img src="./ObsvdErnUSpcpn2026/Obsvd120512z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_202.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120518z.png" width="300"></td>
+  <tr>
+    <td><img src="./ErnUSpcpnSOM/SimpleSOMpcpnErn_231.png" width="300"></td>
+    <td></td>
+    <td><img src="./ObsvdErnUSpcpn2026/Obsvd120600z.png" width="300"></td>
   </tr>
 </table>
     <center>Evolution of the Precipitation Neural Network
